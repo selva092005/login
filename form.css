@@ -1,0 +1,112 @@
+body{
+    background-image: url("https://img.freepik.com/free-vector/blank-forest-daytime-scene-with-various-forest-trees_1308-66089.jpg?t=st=1754728031~exp=1754731631~hmac=cbc3b2beb800a36a0848446e63ed65f558264188853f76182d7cfdfeef53cfa7&w=1480");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    /* margin: 20px; */
+    
+}
+.container{
+    width: 500px;
+    /* flex-direction: column;
+    display: flex; */
+    height: 500px;
+    border: 1px solid black ;
+    margin: 150px auto;
+                     background: rgba(255, 255, 255, 0.1); /* transparent glass effect */
+        backdrop-filter: blur(5px); 
+        -webkit-backdrop-filter: blur(5px); 
+        border-radius: 15px;
+
+}
+.inside{
+     display: flex;
+     flex-direction: column; 
+     position: relative;    
+
+}
+#ip1{
+    width: 60%;
+    font-size: 15px;
+    height: 40px;
+    margin-top: 60px;
+    padding-left: 20px;
+    border-radius: 50px;
+    border: none;
+    border: 1px solid grey;
+    margin-left: 100px;
+    background-color: white;
+}
+#ip2{
+    width: 60%;
+    font-size: 15px;
+    background-color: transparent;
+    height: 40px;
+    margin-top: 40px;
+    border-radius: 50px;
+    margin-left: 100px;
+    border: none;
+    background-color: white;
+    padding-left: 20px;
+    border: 1px solid gray;
+    /* margin-right: 15px; */
+
+
+}
+h1{
+    margin-top: 60px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+input::placeholder{
+    /* text-align: center; */
+    font-size: 15px;
+    color: grey;
+
+}
+#username{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+button{
+    width: 120px;
+    margin-top: 40px;
+    margin-left: 200px;
+    height: 40px;
+    border-radius: 40px;
+    border: none;
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+    font-family: sans-serif;
+    
+}
+button:hover{
+    width: 130px;
+    height: 45px;
+    transition: 1s;
+    border: 1px solid black;
+
+}
+input:focus{
+    outline: none;
+}
+#one{
+      position: absolute;
+  right: 100px;
+  top: 157px;
+  color: gray;
+  pointer-events: none;
+}
+#two{
+    top: 75px;
+    right: 100px;
+    color: grey;
+    position: absolute;
+    
+}
+.container:hover{
+     height: 520px;
+     width: 520px;
+     transition: 1s;
+}
